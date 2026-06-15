@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="floating_button_green">#FF00C853</color>
+    <color name="floating_button_green_pressed">#FF00A043</color>
+    <color name="floating_input_background">#FFFFFFFF</color>
+    <color name="floating_input_text">#FF1A1A1A</color>
+    <color name="floating_input_hint">#FF888888</color>
+    <color name="floating_container_shadow">#33000000</color>
+</resources>

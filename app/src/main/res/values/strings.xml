@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">ScanSimulation</string>
+
+    <string name="notification_channel_name">悬浮发送服务</string>
+    <string name="notification_channel_description">保持悬浮按钮在后台运行</string>
+    <string name="notification_title">悬浮发送按钮运行中</string>
+    <string name="notification_text">点击此处可打开主界面</string>
+
+    <string name="main_title">悬浮发送按钮</string>
+    <string name="status_overlay_granted">悬浮窗权限：已授权</string>
+    <string name="status_overlay_denied">悬浮窗权限：未授权</string>
+    <string name="status_notification_granted">通知权限：已授权</string>
+    <string name="status_notification_denied">通知权限：未授权</string>
+    <string name="status_service_running">服务状态：运行中</string>
+    <string name="status_service_stopped">服务状态：未运行</string>
+
+    <string name="action_grant_overlay">授权悬浮窗</string>
+    <string name="action_grant_notification">授权通知</string>
+    <string name="action_start_service">启动悬浮按钮</string>
+    <string name="action_stop_service">停止悬浮按钮</string>
+    <string name="action_open_demo">打开广播接收演示</string>
+    <string name="action_open_vendor_settings">后台保活设置（厂商）</string>
+    <string name="action_open_battery_optimization">电池优化设置</string>
+
+    <string name="vendor_auto_start_hint">检测到 %s ROM，建议开启「自启动」与「后台运行」白名单</string>
+    <string name="vendor_stock">原生/类原生</string>
+
+    <string name="demo_title">广播接收演示</string>
+    <string name="demo_count_label">接收次数：%d</string>
+    <string name="demo_clear">清空历史</string>
+    <string name="demo_empty">尚无接收记录。\n请在主界面启动悬浮按钮后，\n长按弹出输入框 → 输入 → 点击发送。</string>
+    <string name="demo_broadcast_action">广播 action: %s</string>
+
+    <string name="cd_floating_button">发送按钮</string>
+    <string name="cd_close">关闭输入</string>
+    <string name="hint_enter_data">输入要发送的内容</string>
+</resources>

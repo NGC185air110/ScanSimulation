@@ -1,0 +1,48 @@
+# ===== Android Studio / IntelliJ IDEA =====
+*.iml
+.gradle
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.idea/
+*.iws
+*.ipr
+out/
+
+# ===== Build outputs =====
+/build
+/captures
+/app/build
+/app/release
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+
+# ===== Native build =====
+.externalNativeBuild
+.cxx
+
+# ===== Local config (NEVER commit) =====
+/local.properties
+local.properties
+
+# ===== Kotlin =====
+.kotlin/
+
+# ===== Keystore (NEVER commit) =====
+*.jks
+*.keystore
+keystore.properties
+
+# ===== Logs / Crash =====
+*.log
+*.hprof
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
